@@ -1,0 +1,3 @@
+Multiple LSTM models were implemented, both utilizing word- and character level encoding. The word level encoding achieves a favourable output by producing higher grammatical syntax, however the character level encoding accomplishes a larger context window. 
+
+All LSTM models were trained on a small, as well as a large dataset. The smaller dataset concluded in a lower cross entropy loss, but was prone to over fit, whereas the larger dataset resulted in a higher cross entropy loss and repetition due to under fitting caused by insufficient computational power during training. A beam search post processing method was discussed to counteract the larger dataset's poor achievement.
