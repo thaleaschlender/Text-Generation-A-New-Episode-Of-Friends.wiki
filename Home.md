@@ -1,0 +1,5 @@
+Text generators have many real-world applications. These applications range from writing poetry to writing novels and song lyrics. A fan of the popular book series Game of Thrones used a text generator algorithm to write the next book because “it was taking George RR Martin too long to write and release the next one”. Due to the ability of the text generators to mimic the style and language of an artist through the control of the training data, they can also be used to “Ghost write” lyrics for artists (Potash, Romanov & Rumshisky, 2015).
+
+Moreover, Text Generator applications can extend to create more robust chatbots and can be used to imitate human speech including its quirks and connotations. Thus, ultimately, good text generators may be the path to creating a true Artificial Intelligence. 
+
+In order to investigate the limitations and reliability of Text Generators, text generating algorithms will be created using various python packages. The performance of different algorithms will also be investigated. From this the most accurate and grammatically correct algorithm for the utilized data set can be discovered.
