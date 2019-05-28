@@ -1,0 +1,11 @@
+Both models were trained using the first 5 and the first 50 episodes in order to evaluate their performances on both smaller and larger data sets.
+
+In the smaller dataset, both models were able to reach lower levels of cross-entropy loss than that of the larger dataset. A cross-entropy that is too small results in an output that is barely different from an episode in the training set (it is overfitted). An example of this can be seen in the output of the word-level model trained on 5 episodes with a cross-entropy loss of 0.4354, the model will output almost an exact match to a training episode and does not take the seed into account. 
+
+Conversely a model with a high cross-entropy value is underfitted and will most likely result in a repetitive cycle of words. This can be seen in the output of the 5-episode word-level model with a cross entropy value of 3.7254. The output degenerates into repetitive cycles of ``I know, ". This is a problem that occurs frequently in any text generator model. A possible way to avoid this problem form occurring is to add a penalty to the model when it begins to repeat outputs. However, the most obvious solution to under fitting is to train the model further. 
+
+Due to the aforementioned reasons, both models’ outputs were analysed at a similar cross-entropy loss value of approximately 1.31. With these variables both models make very little grammatical sense and have very narrow (if any) contextual consistency. An advantage of the word-level model is that most of the words outputted are words from the English language. Conversely, the character-level model often outputs words that are non-existent in English.
+
+When the models are run on the larger dataset, both result in a cycle of repeated words. The cycle length of the of the character-level model is larger than that of the word-level model. This means that the character-level model can detect context with a larger window than the word-level model even though the number of characters is notably more than the number of words in the context cycle. 
+
+This repetition in the model is decreased by the proposed post processing method (Beamer Search), although this only considers few paths.
